@@ -1,0 +1,34 @@
+a{
+    color:white;
+    padding: 4px;
+    align-items:end;
+      text-decoration: none;
+   
+}
+a:hover{
+    color:lightcoral;
+
+
+}
+.menu{
+    right:40px;
+    display:inline-block;
+    position: absolute;
+    padding:6px;
+  
+}
+body{
+    background-color: rgb(108, 38, 138);
+}
+img{
+    height: 200px;
+    width: 300px;
+    border-radius:300px;
+}
+#login1{
+    color: white;
+    
+}
+#login2{
+    color:white;
+}
